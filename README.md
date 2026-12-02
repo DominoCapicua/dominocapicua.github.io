@@ -1,0 +1,2 @@
+# Capicua
+Domino individual
