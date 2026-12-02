@@ -14,6 +14,7 @@ Una ficha de dominó tres doble, de pie y en marfil, sobre tapete verde, con el 
 | `icon-maskable-192.png`, `icon-maskable-512.png` | Iconos de la PWA (`purpose: "maskable"`). |
 | `apple-touch-icon.png` | 180×180 para iPhone/iPad. |
 | `favicon.ico`, `favicon-32.png` | Pestaña del navegador (el .ico incluye 16, 32 y 48 px). |
+| `og-image.png` | Tarjeta de 1200×630 que aparece al compartir el enlace (WhatsApp, redes, etc.). |
 
 ## Colores
 
