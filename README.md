@@ -1,5 +1,7 @@
 # Capicúa
 
+**Jugar:** https://dominocapicua.github.io/
+
 Juego de estimulación cognitiva para personas con Alzheimer, deterioro cognitivo leve o similares. Hermano de «Dicho y hecho», «Garbanzo negro» y «Que ni pintado».
 
 Dominó sencillo para una persona. Sobre el tapete hay una cadena de fichas con el extremo derecho marcado en latón. El jugador tiene tres fichas en la mano y **exactamente una encaja**: al tocarla, se coloca sola en la mesa. Cada ronda son cinco jugadas.
@@ -58,9 +60,11 @@ node herramientas/comprobar.js
 
 ## Publicarlo en GitHub Pages
 
+El juego se publica desde el repositorio [`DominoCapicua/dominocapicua.github.io`](https://github.com/DominoCapicua/dominocapicua.github.io). Como el repositorio se llama igual que la organización seguida de `.github.io`, GitHub lo sirve en la raíz: **https://dominocapicua.github.io/**
+
 1. Suba los cambios a GitHub (rama `main`).
-2. En el repositorio: **Settings → Pages → Build and deployment**, origen «Deploy from a branch», rama `main` y carpeta `/ (root)`. Guarde.
-3. En uno o dos minutos estará en `https://<usuario>.github.io/Capicua/`.
+2. Configuración (ya hecha): **Settings → Pages → Build and deployment**, origen «Deploy from a branch», rama `main` y carpeta `/ (root)`.
+3. En uno o dos minutos los cambios estarán publicados.
 
 ### Actualizar la app ya instalada
 
