@@ -21,7 +21,10 @@
     final: $('final'),
     finalTitulo: $('final-titulo'),
     finalTexto: $('final-texto'),
-    btnOtra: $('btn-otra')
+    btnOtra: $('btn-otra'),
+    app: $('app'),
+    inicio: $('inicio'),
+    btnJugar: $('btn-jugar')
   };
 
   // plan: cadena completa de la ronda, [izquierda, derecha]; plan[0] es la ficha inicial.
@@ -347,13 +350,19 @@
     }, 80);
   });
 
-  var guardado = cargar();
-  if (guardado) retomar(guardado);
-  else nuevaRonda();
+  // La partida empieza al pulsar «Jugar». Si quedó una ronda a medias, se retoma.
+  el.btnJugar.addEventListener('click', function () {
+    el.inicio.hidden = true;
+    el.app.hidden = false;
+    var guardado = cargar();
+    if (guardado) retomar(guardado);
+    else nuevaRonda();
+    el.progresoTexto.focus();
+  });
 
   // Cuando termina de cargar la fuente, las medidas pueden cambiar un poco
   if (document.fonts && document.fonts.ready) {
-    document.fonts.ready.then(function () { if (!bloqueado) colocarCadena(false); });
+    document.fonts.ready.then(function () { if (estado && !bloqueado) colocarCadena(false); });
   }
 
   if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {

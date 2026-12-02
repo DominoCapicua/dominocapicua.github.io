@@ -304,11 +304,51 @@ img, svg { display: block; }
 .boton:hover { background: var(--laton-claro); }
 .boton:active { transform: translateY(3px); box-shadow: 0 1px 0 #a8873a, 0 4px 10px rgba(0, 0, 0, .3); }
 
+/* ===== Pantalla de inicio ===== */
+.inicio {
+  height: 100vh;
+  height: 100dvh;
+  max-width: 34rem;
+  margin: 0 auto;
+  padding:
+    max(24px, env(safe-area-inset-top))
+    max(20px, env(safe-area-inset-right))
+    max(24px, env(safe-area-inset-bottom))
+    max(20px, env(safe-area-inset-left));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(28px, 6dvh, 52px);
+  text-align: center;
+}
+.inicio-centro { display: flex; flex-direction: column; align-items: center; gap: 14px; }
+.inicio-logo {
+  width: min(46vw, 28dvh, 200px);
+  height: auto;
+  margin-bottom: 6px;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35));
+}
+.inicio-titulo {
+  margin: 0;
+  font-size: clamp(2.4rem, 10vw, 3.2rem);
+  line-height: 1.05;
+  font-weight: 700;
+  letter-spacing: .01em;
+}
+.inicio-lema { margin: 0; max-width: 20em; font-size: clamp(20px, 2.4vw + 10px, 26px); }
+.boton-jugar { min-height: 80px; font-size: 1.5rem; }
+
+/* La mesa aparece con un fundido al empezar */
+.app { animation: aparecer var(--t-media) var(--curva); }
+@keyframes aparecer { from { opacity: 0; } }
+
 /* Sin movimiento si el sistema lo pide */
 @media (prefers-reduced-motion: reduce) {
   .ficha-mano.temblor,
   .ficha-mano.senalada,
-  .mano.entrando .ficha-mano { animation: none; }
+  .mano.entrando .ficha-mano,
+  .app { animation: none; }
   .ficha-mano { transition: none; }
 }
 
