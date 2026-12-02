@@ -1,6 +1,6 @@
 /* Service worker de Capicúa.
    Cambie VERSION cuando modifique archivos para que todos los dispositivos reciban la nueva versión. */
-const VERSION = 'v3';
+const VERSION = 'v4';
 const CACHE = 'capicua-' + VERSION;
 
 const RECURSOS = [
