@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Capicúa</title>
+  <meta name="description" content="Dominó sencillo para una persona. Coloque la ficha que encaja, a su ritmo.">
+  <link rel="icon" href="icons/favicon.ico" sizes="any">
+  <link rel="icon" href="icons/capicua-icono.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1c5a40">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Capicúa">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preload" href="fonts/atkinson-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/atkinson-700.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app" class="app">
+    <header class="cabecera">
+      <div class="marca">
+        <img class="marca-simbolo" src="icons/capicua-simbolo.svg" alt="" width="21" height="42">
+        <h1 class="marca-nombre">Capicúa</h1>
+      </div>
+      <div class="progreso">
+        <p class="progreso-texto" id="progreso-texto" tabindex="-1">Jugada 1 de 5</p>
+        <ol class="progreso-puntos" id="progreso-puntos" aria-hidden="true"></ol>
+      </div>
+    </header>
+
+    <!-- Mesa: marco de madera, tapete verde y la cadena de fichas -->
+    <section class="mesa" aria-label="Mesa">
+      <div class="tapete" id="tapete" role="img" aria-label="">
+        <div class="cadena" id="cadena"></div>
+      </div>
+    </section>
+
+    <!-- Indicación (se anuncia a los lectores de pantalla) -->
+    <p class="mensaje" id="mensaje" aria-live="polite"></p>
+
+    <!-- Mano: tres fichas, exactamente una encaja -->
+    <section class="mano-zona" id="mano-zona" aria-label="Sus fichas">
+      <div class="mano" id="mano"></div>
+      <div class="atril" aria-hidden="true"></div>
+    </section>
+
+    <!-- Final de la ronda -->
+    <section class="final" id="final" hidden aria-labelledby="final-titulo">
+      <h2 class="final-titulo" id="final-titulo" tabindex="-1">Ronda completada</h2>
+      <p class="final-texto" id="final-texto"></p>
+      <button type="button" class="boton" id="btn-otra">Jugar otra ronda</button>
+    </section>
+  </main>
+
+  <script src="domino.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
